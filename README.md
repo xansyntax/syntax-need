@@ -13,7 +13,7 @@ Syntax Need downloads video, audio, and photo carousels from **8 core platforms*
 ## Access & Downloads
 
 - **Web App (Instant):** [syntax-need.vercel.app](https://syntax-need.vercel.app)
-- **Android (APK) & iOS (IPA):** [Download Latest Release](https://github.com/xansyntax/syntax-need/releases)
+- **Android (APK):** [Download Latest Release](https://github.com/xansyntax/syntax-need/releases)
 
 ---
 
